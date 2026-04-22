@@ -1,0 +1,13 @@
+kis:
+  app_key: ""        # .env의 KIS_APP_KEY로 대체됨 (여기 직접 입력 비권장)
+  app_secret: ""     # .env의 KIS_APP_SECRET으로 대체됨
+  account_no: ""     # .env의 KIS_ACCOUNT_NO로 대체됨 (계좌번호 앞 8자리)
+  account_code: "01" # 계좌번호 뒤 2자리 (일반적으로 01)
+  mode: "real"       # real | paper (모의투자)
+
+bollinger:
+  period: 20
+  std_multiplier: 2.0
+
+slack:
+  webhook_url: ""    # .env의 SLACK_WEBHOOK_URL로 대체됨
